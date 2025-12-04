@@ -1,0 +1,12 @@
+.App {
+  text-align: center;
+  position: relative;
+}
+.App .Logo svg{
+  background-color: rgba(0, 0, 0, 0);
+}
+.App .Logo{
+  background-color: rgba(235, 128, 128, 0);
+  position: relative;
+}
+
