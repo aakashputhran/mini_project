@@ -123,7 +123,7 @@ const ChatbotLanding = ({ onToggleTree }) => {
     }
   };
 
-  const api = 'AIzaSyBXGLRuAfkHwbmFgBxRjTMpAywHOy981jY'
+  const api = 'Api-key'
   const genAI = new GoogleGenerativeAI(api);
   const model = genAI.getGenerativeModel({
     model: "gemini-1.5-flash-8b",
